@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Video Dialogue Search</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Video Dialogue Search</h1>
+            <p>Find the exact frame where a phrase is spoken</p>
+        </header>
+
+        <div class="card search-card">
+            <form id="search-form">
+                <div class="input-group">
+                    <label for="url">Video URL</label>
+                    <input type="url" id="url" placeholder="https://ok.ru/video/..." required>
+                </div>
+                <div class="input-group">
+                    <label for="phrase">Target Phrase</label>
+                    <input type="text" id="phrase" placeholder="e.g. good night sherlock holmes" required>
+                </div>
+                <button type="submit" id="submit-btn">
+                    <span class="btn-text">Find Frame</span>
+                    <div class="spinner hidden"></div>
+                </button>
+            </form>
+        </div>
+
+        <div id="status-container" class="status-container hidden">
+            <div class="status-pulse"></div>
+            <p id="status-text">Transcribing video... (This usually takes 2-4 minutes)</p>
+        </div>
+
+        <div id="result-card" class="card result-card hidden">
+            <div class="result-header">
+                <h2>Match Found!</h2>
+                <span id="res-time" class="badge">00:00:00.000</span>
+            </div>
+            
+            <div class="image-container">
+                <img id="res-image" src="" alt="Target Frame">
+            </div>
+            
+            <div class="result-details">
+                <div class="detail-item">
+                    <span class="label">Spoken Text:</span>
+                    <span id="res-text" class="value">""</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">Exact Frame:</span>
+                    <span id="res-frame" class="value">0</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">Processing Time:</span>
+                    <span id="res-proc" class="value">0s</span>
+                </div>
+            </div>
+        </div>
+        
+        <div id="error-card" class="card error-card hidden">
+            <p id="error-text">An error occurred.</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

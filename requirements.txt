@@ -1,0 +1,10 @@
+yt-dlp
+faster-whisper
+thefuzz
+opencv-python
+python-dotenv
+imageio-ffmpeg
+pytest
+fastapi
+uvicorn
+pydantic

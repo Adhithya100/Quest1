@@ -1,0 +1,20 @@
+# Environments
+venv/
+env/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Media/Downloads (Don't upload large video/audio files)
+*.mp4
+*.mkv
+*.wav
+*.mp3
+*.jpg
+*.png
+
+# Temp Processing Directory
+temp/
